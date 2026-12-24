@@ -5,6 +5,24 @@ vbotka.freebsd_nginx 1.0 Release Notes
 .. contents:: Topics
 
 
+1.1.0
+=====
+
+Release Summary
+---------------
+Ansible 2.22 upgrade.
+Supported versions 14.5, 15.1, and 15.2
+
+Major Changes
+-------------
+
+Minor Changes
+-------------
+
+Breaking Changes / Porting Guide
+--------------------------------
+
+
 1.0.2
 =====
 
