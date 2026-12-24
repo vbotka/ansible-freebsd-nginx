@@ -5,6 +5,20 @@ vbotka.freebsd_nginx 1.0 Release Notes
 .. contents:: Topics
 
 
+1.1.1
+=====
+
+Release Summary
+---------------
+Maintenace update.
+
+Major Changes
+-------------
+
+Minor Changes
+-------------
+
+
 1.1.0
 =====
 
