@@ -15,9 +15,13 @@ Supported versions 14.5, 15.1, and 15.2
 
 Major Changes
 -------------
+* Update conf.yml. Write the configuration and then validate it. Restore from
+  backup when validation fails. See the in-line comments.
+* Update handlers. Restart or reload Nginx only if not already started.
 
 Minor Changes
 -------------
+* Update README.md
 
 Breaking Changes / Porting Guide
 --------------------------------

@@ -5,6 +5,7 @@
 # handlers for vbotka.freebsd_nginx
 - name: Enable and start nginx
   listen: enable and start nginx
+  register: nginx_started
   vbotka.freebsd.service:
     script: "{{ nginx_service }}"
     command: start
@@ -17,14 +18,18 @@
 
 - name: Restart nginx
   listen: restart nginx
-  when: nginx_enable | bool
+  when:
+    - nginx_enable | bool
+    - not (nginx_started.changed | d(false))
   vbotka.freebsd.service:
     script: "{{ nginx_service }}"
     command: restart
 
 - name: Reload nginx
   listen: reload nginx
-  when: nginx_enable | bool
+  when:
+    - nginx_enable | bool
+    - not (nginx_started.changed | d(false))
   vbotka.freebsd.service:
     script: "{{ nginx_service }}"
     command: reload
